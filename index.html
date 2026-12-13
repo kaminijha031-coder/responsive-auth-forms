@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0">
+  <title>Welcome — Fieldnote</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="intro-panel" aria-label="About Fieldnote">
+      <a class="brand" href="#" aria-label="Fieldnote home">
+        <span class="brand-mark" aria-hidden="true">f</span>
+        <span>fieldnote</span>
+      </a>
+
+      <div class="intro-copy">
+        <span class="eyebrow"><span class="status-dot"></span> A little space for you</span>
+        <h1>Make room<br>for <em>what matters.</em></h1>
+        <p>A calmer place to collect your thoughts, make plans, and keep track of the little things.</p>
+        <div class="quote-card">
+          <div class="quote-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>“Finally, a place that feels like mine. Simple, thoughtful, and easy to come back to.”</p>
+          <div class="quote-person"><span class="avatar">JM</span><span><strong>Jamie M.</strong><small>Fieldnote member</small></span></div>
+        </div>
+      </div>
+
+      <div class="intro-footer"><span>Thoughtfully made for everyday life.</span><span>© 2025 Fieldnote</span></div>
+      <span class="decor decor-one" aria-hidden="true"></span>
+      <span class="decor decor-two" aria-hidden="true"></span>
+    </section>
+
+    <section class="form-panel" aria-label="Your account">
+      <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">f</span><span>fieldnote</span></div>
+
+      <div class="auth-card" id="auth-card">
+        <div class="form-heading">
+          <span class="eyebrow" id="form-eyebrow">YOUR NEXT CHAPTER</span>
+          <h2 id="form-title">Welcome back</h2>
+          <p id="form-subtitle">Pick up right where you left off.</p>
+        </div>
+
+        <div class="form-tabs" role="tablist" aria-label="Account options">
+          <button class="tab-button is-active" id="signin-tab" type="button" role="tab" aria-selected="true" aria-controls="signin-form">Sign in</button>
+          <button class="tab-button" id="signup-tab" type="button" role="tab" aria-selected="false" aria-controls="signup-form">Create account</button>
+        </div>
+
+        <div class="notice" id="form-message" role="status" aria-live="polite" hidden></div>
+
+        <form id="signin-form" class="auth-form" novalidate>
+          <label class="field">
+            <span>Email address</span>
+            <input id="signin-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <input id="signin-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+          </label>
+          <button class="primary-button" type="submit">Sign in <span aria-hidden="true">→</span></button>
+          <p class="form-footnote">New to Fieldnote? <button class="text-button" type="button" data-switch="signup">Create an account</button></p>
+        </form>
+
+        <form id="signup-form" class="auth-form" novalidate hidden>
+          <label class="field">
+            <span>Your name</span>
+            <input id="signup-name" name="name" type="text" autocomplete="name" placeholder="How should we call you?" minlength="2" maxlength="60" required>
+          </label>
+          <label class="field">
+            <span>Email address</span>
+            <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label class="field">
+            <span>Your place <small>Optional</small></span>
+            <input id="signup-place" name="place" type="text" autocomplete="address-level2" placeholder="City or town">
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <input id="signup-password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" required>
+          </label>
+          <label class="field">
+            <span>Confirm password</span>
+            <input id="signup-confirm" name="confirm-password" type="password" autocomplete="new-password" placeholder="Type it one more time" minlength="8" required>
+          </label>
+          <label class="check-row">
+            <input id="terms" name="terms" type="checkbox" required>
+            <span>I agree to the <a href="#privacy-note">demo terms</a> and understand this is a local-only demo.</span>
+          </label>
+          <button class="primary-button" type="submit">Create your account <span aria-hidden="true">→</span></button>
+          <p class="form-footnote">Already have an account? <button class="text-button" type="button" data-switch="signin">Sign in</button></p>
+        </form>
+
+        <p class="privacy-note" id="privacy-note"><span aria-hidden="true">⌑</span> Demo only: account details stay in this browser. Don't use a real or reused password.</p>
+      </div>
+
+      <section class="dashboard-card" id="dashboard" aria-labelledby="dashboard-title" hidden>
+        <span class="welcome-icon" aria-hidden="true">✳</span>
+        <span class="eyebrow">YOUR SPACE IS READY</span>
+        <h2 id="dashboard-title">Good to have you here.</h2>
+        <p class="dashboard-intro">You're signed in to your Fieldnote demo account.</p>
+        <div class="profile-card">
+          <span class="avatar profile-avatar" id="profile-initials">FN</span>
+          <div><strong id="profile-name">Fieldnote member</strong><span id="profile-email"></span><span id="profile-place"></span></div>
+        </div>
+        <div class="dashboard-note"><span aria-hidden="true">✦</span><p>This is your little corner of the internet. Take a breath, and make it your own.</p></div>
+        <button class="secondary-button" id="signout-button" type="button">Sign out <span aria-hidden="true">↗</span></button>
+        <p class="privacy-note"><span aria-hidden="true">⌑</span> Demo account data is stored in this browser only.</p>
+      </section>
+
+      <span class="corner-note">Made for the moments in between.</span>
+    </section>
+  </main>
+</body>
+</html>
